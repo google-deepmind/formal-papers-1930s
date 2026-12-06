@@ -1,0 +1,48 @@
+version: "v0.4"
+project:
+  name: "kubota-satz-eiflaechen-1930"
+  description: "Lean 4 (v4.36.0) formalization of Ein synthetischer Beweis eines Satzes \u00fcber Eifl\u00e4chen"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "Ein synthetischer Beweis eines Satzes \u00fcber Eifl\u00e4chen"
+    authors:
+      - "Tadahiko Kubota"
+    id: "kubota-satz-eiflaechen-1930"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1930
+    url: "https://doi.org/10.4099/jjm1924.7.0_171"
+    source_category: "journals"
+    doi: "10.4099/jjm1924.7.0_171"
+    venue: "Japanese Journal of Mathematics, vol. 7 (1930), p. 171-172"
+    language: "de"
+    note: "Public domain in the United States: first published 1930, before 1931 (US copyright term expired)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "hilfssatz_1"
+      file: "Papers/kubota_satz_eiflaechen_1930/Main.lean"
+      sorry_count: 0
+    - declaration: "hilfssatz_2"
+      file: "Papers/kubota_satz_eiflaechen_1930/Main.lean"
+      sorry_count: 0
+    - declaration: "kubota_homothety_theorem"
+      file: "Papers/kubota_satz_eiflaechen_1930/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"

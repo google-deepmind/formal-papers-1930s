@@ -1,0 +1,54 @@
+version: "v0.4"
+project:
+  name: "takahashi-bemerkung-rado-1930"
+  description: "Lean 4 (v4.36.0) formalization of Bemerkung zu einer Arbeit von Herrn Rad\u00f3"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "Bemerkung zu einer Arbeit von Herrn Rad\u00f3"
+    authors:
+      - "Shin-ichi Takahashi"
+    id: "takahashi-bemerkung-rado-1930"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1930
+    url: "https://doi.org/10.4099/jjm1924.7.0_161"
+    source_category: "journals"
+    doi: "10.4099/jjm1924.7.0_161"
+    venue: "Japanese Journal of Mathematics, vol. 7 (1930), p. 161-162"
+    language: "de"
+    note: "Public domain in the United States: first published 1930, before 1931 (US copyright term expired). Non-US (e.g. Japanese life+70) copyright status is NOT confirmed."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "takahashi_starlike_concentric_disks"
+      file: "Papers/takahashi_bemerkung_rado_1930/Main.lean"
+      sorry_count: 0
+    - declaration: "takahashi_starlike_domain_concentric_disks"
+      file: "Papers/takahashi_bemerkung_rado_1930/Main.lean"
+      sorry_count: 0
+    - declaration: "normalizeUnivalent_mem_classS"
+      file: "Papers/takahashi_bemerkung_rado_1930/Main.lean"
+      sorry_count: 0
+    - declaration: "starConvex_image_iff_normalizeUnivalent"
+      file: "Papers/takahashi_bemerkung_rado_1930/Main.lean"
+      sorry_count: 0
+    - declaration: "mobiusExample_mem_classS_and_starlike"
+      file: "Papers/takahashi_bemerkung_rado_1930/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"

@@ -1,0 +1,56 @@
+version: "v0.4"
+project:
+  name: "shoda-gruppentheoretischer-matrizen-1930"
+  description: "Lean 4 (v4.36.0) formalization of Gruppentheoretischer Beweis des \u00c4quivalenz- und Enthaltenseinsatzes in der Theorie der Matrizen mit ganzen Koeffizienten"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "Gruppentheoretischer Beweis des \u00c4quivalenz- und Enthaltenseinsatzes in der Theorie der Matrizen mit ganzen Koeffizienten"
+    authors:
+      - "Kenjiro Shoda"
+    id: "shoda-gruppentheoretischer-matrizen-1930"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1930
+    url: "https://doi.org/10.2183/pjab1912.6.217"
+    source_category: "journals"
+    doi: "10.2183/pjab1912.6.217"
+    venue: "Proceedings of the Imperial Academy, vol. 6 (1930), p. 217-219"
+    note: "Public domain in the United States: first published 1930, before 1931 (US copyright term expired). Non-US (e.g. Japanese life+70) copyright status is NOT confirmed."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "smith_normal_form_canonical"
+      file: "Papers/shoda_gruppentheoretischer_matrizen_1930/Part1.lean"
+      sorry_count: 0
+    - declaration: "frobenius_equivalence_theorem"
+      file: "Papers/shoda_gruppentheoretischer_matrizen_1930/Part1.lean"
+      sorry_count: 0
+    - declaration: "frobenius_unimodular_equiv_iff_equiv"
+      file: "Papers/shoda_gruppentheoretischer_matrizen_1930/Part1.lean"
+      sorry_count: 0
+    - declaration: "frobenius_containment_theorem"
+      file: "Papers/shoda_gruppentheoretischer_matrizen_1930/Main.lean"
+      sorry_count: 0
+    - declaration: "frobenius_relative_containment_theorem"
+      file: "Papers/shoda_gruppentheoretischer_matrizen_1930/Main.lean"
+      sorry_count: 0
+    - declaration: "frobenius_relative_equivalence_theorem"
+      file: "Papers/shoda_gruppentheoretischer_matrizen_1930/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
